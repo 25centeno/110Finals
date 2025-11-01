@@ -10,5 +10,7 @@ function SmartHref(PlaceId){
 
     } else if (PlaceId == 5){
         window.location = "https://25centeno.github.io/TicTacToe/"
+    } else if (PlaceId == 6){
+        window.localStorage = "https://25centeno.github.io/110Finals/SiteRemake/"
     }
 }

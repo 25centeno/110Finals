@@ -1,0 +1,114 @@
+/* All */
+* {font-family: sans-serif; margin: 0; box-sizing: border-box;}
+header *{transition: 0.25s;}
+
+/* Normal */
+body{margin: 0px; background-color: dimgray;}
+
+header{background-color: rgb(75, 75, 85); height: 100px; padding-left: 10%; padding-right: 10%; align-content: center; position: fixed; left: 0; right: 0; transition: 0.25s; z-index: 1;}
+header h1{display: inline; color: white;}
+
+nav{float: right; height: 36px; align-content: center;}
+nav ul{padding-left: 0;}
+nav ul li{margin: 10px; display: inline;}
+nav ul li a{color: grey;}
+
+article{padding-top: 101px;}
+section{margin: 0; text-align: center;}
+section h2{font-family: serif;}
+
+form{padding: 25px 50px;}
+form input{width: 100%; border-radius: 15px; border: none; outline: lightgrey 1px solid; height: 30px;}
+form textarea{width: 100%; height: 100px; resize: none; outline: lightgray 1px solid; border: none; border-radius: 15px; padding: 10px;}
+form p{margin-top: 25px; text-align: left;}
+form h3{font-family: serif; font-size: 150%; text-align: left;}
+
+footer{background-color: rgb(75, 75, 85); padding-top: 100px; padding-bottom: 200px;}
+footer h3{color: white; font-family: serif; margin: 20px 0px;}
+footer a{color: grey; display: block; transition: 0.25s;}
+
+a{text-decoration: none; color: black;}
+h3{font-weight: 100;}
+p{color: grey;}
+blockquote{color: gray; font-size: larger; font-style: italic;}
+
+/* Classes */
+.flexContainer{display: flex; margin: 0% 10%;}
+.flexSubContainer{display: flex; margin: 0% 10%; align-content: space-evenly;}
+.flex1{width: 100%;}
+.flex2{width: 50%;}
+.flex3{width: 33.33%; padding: 10px;}
+.flex4{width: 25%; padding: 10px;}
+.flex5{width: 20%;}
+.flex11{width: 11.11%; padding: 10px;}
+.flex22{width: 22.22%; padding: 10px;}
+.flex66{width: 66.66%; padding: 10px;}
+.flex80{width: 80%;}
+
+.Darkth{background-color: rgb(75, 75, 85); color: white;}
+.Darkth p{color: white;}
+.LightGreyth{background-color: whitesmoke;}
+.LightGreyth h2{color: orange;}
+.Whiteth{background-color: white;}
+.Whiteth h2{color: orange;}
+.DarkGreyth{background-color: gainsboro; margin: 10px;}
+
+.iconBig{font-size: 40px; color: orange; padding: 20px;}
+.iconBig2{font-size: 40px; color: orange;}
+.iconBig3{font-size: 20px; color: grey; margin: 0px 10px; transition: 0.25s;}
+.CircleIcon{width: 50px; height: 50px; border: 1px solid; border-radius: 100px; display: inline-block;}
+
+.ButtonBig{background-color: orange; color: white;  width: 25%; height: 50px; font-size: larger; margin-top: 25px; border-radius: 100px; border: none;}
+.SubmitButton{min-width: 150px; background-color: orange; color: white;  width: 25%; height: 50px; font-size: larger; margin-top: 25px; border-radius: 30px; border: none;}
+
+.Link{color: orange;}
+
+.PTextLeft{text-align: left; margin: auto 10%;}
+.PTextLeftNM{text-align: left;}
+.SmallerP{font-size: small; color: grey;}
+
+.extraPadding{padding: 50px 0px;}
+.margin10{margin: 10px;}
+
+/* Id */
+#CurrentlyOn{color: white;}
+
+#Section1{height: 600px; align-content: center;}
+#Section1 h2{font-size: 300%; margin-bottom: 25px;}
+
+#Section2{padding-bottom: 50px;}
+#Section2 h2{font-size: 250%; padding-top: 50px; padding-bottom: 25px;}
+
+#Section3{padding-bottom: 50px;}
+#Section3 h2{font-size: 250%; padding-top: 50px; padding-bottom: 25px; text-align: left; margin-left: 10%; margin-right: 10%;}
+#Section3 p{font-size: 75%;}
+
+#Section4{padding-bottom: 50px; border-bottom: 1px lightgrey solid;}
+#Section4 h2{font-size: 250%; padding-top: 50px; padding-bottom: 25px; text-align: left; margin-left: 10%; margin-right: 10%;}
+
+#Section5{padding-bottom: 50px; padding-top: 50px; border-top: 1px lightgrey solid;}
+#Section5 h2{padding-bottom: 25px; font-size: 250%;}
+#Section5 li{margin: 10px 0px;}
+
+#Section6{padding-bottom: 50px;}
+#Section6 h2{padding-top: 50px; padding-bottom: 25px; font-size: 250%;}
+
+#Section7{padding-bottom: 50px;}
+#Section7 h2{padding-top: 50px; padding-bottom: 25px; font-size: 250%;}
+
+#Section8{padding-bottom: 50px;}
+#Section8 h2{padding-top: 50px; padding-bottom: 25px; font-size: 250%;}
+
+#NewsLetter{display: flex;}
+#NewsLetter input{border-radius: 15px 0 0 15px; display: inline; width: 75%; border: none; padding: none; background-color: transparent; outline: 1px solid grey; color: white;}
+#NewsLetter button{border-radius: 0 15px 15px 0; display: inline; width: 25%; border: none; padding: none; background-color: orange; transition: 0.25s;}
+
+/* Psudo */
+nav a:hover{color: white;}
+footer a:hover{color: white;}
+
+#NewsLetter button:hover {background-color: white;}
+
+.iconBig3:hover{cursor: pointer; color: white;}
+.ButtonBig:hover{cursor: pointer;}
+.Link:hover{text-decoration: underline; cursor: pointer;}
